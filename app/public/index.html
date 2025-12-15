@@ -1,25 +1,90 @@
-<!doctype html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Express + Prometheus Demo</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Emmanuel Services - Cloud & DevOps</title>
     <style>
-      body { font-family: Arial, sans-serif; margin: 40px; }
-      code { background: #f3f3f3; padding: 2px 6px; border-radius: 4px; }
-      .box { padding: 16px; border: 1px solid #ddd; border-radius: 8px; max-width: 760px; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #0a74da;
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        main {
+            padding: 2rem;
+        }
+
+        .services {
+            background-color: #ffffff;
+            margin: 1rem auto;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            max-width: 700px;
+        }
+
+        /* --- NEW STYLES FOR CONNECT SECTION --- */
+        .connect-section {
+            background-color: #e6f7ff; /* Light blue background to distinguish it */
+            border-left: 5px solid #0a74da; /* A prominent blue border on the left */
+            margin: 2rem auto; /* More space above and below */
+            padding: 1.5rem 2rem; /* Slightly larger padding */
+            max-width: 700px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* A slightly stronger shadow */
+        }
+
+        .connect-section h2 {
+            color: #0a74da; /* The header color matches the main header */
+        }
+
+        .connect-section a {
+            color: #0056b3; /* A strong, visible link color */
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .connect-section a:hover {
+            text-decoration: underline;
+        }
     </style>
-  </head>
-  <body>
-    <h1>Express Web App (Demo)</h1>
-    <div class="box">
-      <p>Endpoints:</p>
-      <ul>
-        <li><code>/health</code> health check</li>
-        <li><code>/metrics</code> Prometheus metrics</li>
-        <li><code>/api</code> API endpoint, add <code>?fail=1</code> to simulate 500s</li>
-        <li><code>/slow</code> latency endpoint, add <code>?ms=2000</code></li>
-      </ul>
-      <p>Use the scripts in <code>scripts/</code> to simulate normal traffic and an incident.</p>
-    </div>
-  </body>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Emmanuel Services</h1>
+        <p>Empowering Cloud & DevOps Engineers Worldwide</p>
+    </header>
+    <main>
+        <section class="services">
+            <h2>Our Services</h2>
+            <ul>
+                <li>DevOps Training & Certification Support</li>
+                <li>Cloud Architecture (AWS, Azure, GCP)</li>
+                <li>CI/CD Automation & GitHub Integration</li>
+                <li>Infrastructure as Code (Terraform, Ansible)</li>
+                <li>DevSecOps & FinOps Implementation</li>
+                <li>AI and Machine Learning</li>
+            </ul>
+        </section>
+
+        <section class="connect-section">
+            <h2>Connect with Emmanuel</h2>
+            <ul>
+                <li>Visit my personal website: <a href="https://www.emmanuelnaweji.com/" target="_blank">Emmanuel Naweji - Cloud & DevOps</a></li>
+                <li>Watch me build infrastructure on my YouTube channel: <a href="https://www.youtube.com/@TechWithEmmanuel" target="_blank">Tech With Emmanuel</a></li>
+            </ul>
+        </section>
+        
+    </main>
+</body>
 </html>
