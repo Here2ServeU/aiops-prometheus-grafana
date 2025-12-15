@@ -1,0 +1,36 @@
+groups:
+  - name: app_alerts
+    rules:
+      - alert: High5xxErrorRate
+        expr: |
+          sum(rate(http_requests_total{route="/api",status=~"5.."}[1m]))
+          /
+          sum(rate(http_requests_total{route="/api"}[1m])) > 0.2
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "High 5xx error rate on /api"
+          description: "More than 20% of /api requests are failing (last 1m)."
+
+      - alert: HighLatencyP95
+        expr: |
+          histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket{route="/slow"}[1m]))) > 1
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "High p95 latency on /slow"
+          description: "p95 latency on /slow is above 1s (last 1m)."
+
+  - name: container_alerts
+    rules:
+      - alert: ContainerCpuHigh
+        expr: |
+          (sum(rate(container_cpu_usage_seconds_total{container_label_com_docker_compose_service="app"}[1m])) * 100) > 80
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "High CPU for app container"
+          description: "App container CPU usage is above 80% (1m)."

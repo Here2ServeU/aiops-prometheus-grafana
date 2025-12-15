@@ -1,0 +1,14 @@
+{
+  "name": "demo-express-prom-app",
+  "version": "1.0.0",
+  "description": "Express app exporting Prometheus metrics for demo",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "prom-client": "^15.1.3"
+  }
+}

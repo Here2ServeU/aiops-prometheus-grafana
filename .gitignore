@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+
+# Node
+node_modules
+npm-debug.log*
+
+# Grafana (if you later add volumes)
+grafana_data
+prometheus_data
+
+# Secrets
+.env

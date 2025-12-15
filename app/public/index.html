@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Express + Prometheus Demo</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 40px; }
+      code { background: #f3f3f3; padding: 2px 6px; border-radius: 4px; }
+      .box { padding: 16px; border: 1px solid #ddd; border-radius: 8px; max-width: 760px; }
+    </style>
+  </head>
+  <body>
+    <h1>Express Web App (Demo)</h1>
+    <div class="box">
+      <p>Endpoints:</p>
+      <ul>
+        <li><code>/health</code> health check</li>
+        <li><code>/metrics</code> Prometheus metrics</li>
+        <li><code>/api</code> API endpoint, add <code>?fail=1</code> to simulate 500s</li>
+        <li><code>/slow</code> latency endpoint, add <code>?ms=2000</code></li>
+      </ul>
+      <p>Use the scripts in <code>scripts/</code> to simulate normal traffic and an incident.</p>
+    </div>
+  </body>
+</html>
