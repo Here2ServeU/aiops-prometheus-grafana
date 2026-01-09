@@ -78,6 +78,18 @@ services:
     networks:
       - monitoring
 
+  forecaster:
+    build:
+      context: ./ai-models
+    volumes:
+      - ./ai-models:/app
+    environment:
+      - PROMETHEUS_URL=http://prometheus:9090
+    depends_on:
+      - prometheus
+    networks:
+      - monitoring
+
 networks:
   monitoring:
     driver: bridge
