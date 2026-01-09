@@ -134,11 +134,6 @@ This infrastructure isn't just a collection of tools; it’s a **blueprint for m
 
 ---
 
-I've updated the **Multi-Cloud Implementation** section to focus on deploying directly to managed container services (like **ECS**, **ACI**, and **Cloud Run**) rather than just running Docker on a virtual machine. This approach is more "cloud-native" and production-ready.
-
-You can paste this updated section into the [README.md editor](https://github.com/Here2ServeU/aiops-prometheus-grafana/tree/main) on your screen:
-
----
 
 ## **V. Multi-Cloud Implementation**
 
@@ -260,4 +255,14 @@ In robotics and cloud-native systems, observability is used to detect **Hardware
 
 ---
 
-**Next Step:** Would you like me to help you draft a **Python script** that pulls these Prometheus metrics into a [Pandas DataFrame](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html) for your first forecasting model?
+## **About the Author**
+
+**Emmanuel Naweji** is a **Cloud/DevOps/SRE Architect** and a **Ph.D. Candidate** specializing in **AI/ML/Robotics and Cloud Native Systems**. He focuses on bridging the gap between advanced AI research and high-availability cloud infrastructure to build autonomous, self-healing systems.
+
+* **Website**: [emmanuelnaweji.com](https://www.emmanuelnaweji.com/)
+* **LinkedIn**: [linkedin.com/in/ready2assist](https://www.linkedin.com/in/ready2assist/)
+* **GitHub**: [github.com/Here2ServeU](https://github.com/Here2ServeU)
+* **YouTube**: [Tech With Emmanuel](https://www.youtube.com/@TechWithEmmanuel)
+
+---
+
