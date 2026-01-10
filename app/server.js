@@ -80,3 +80,17 @@ app.get("/slow", async (req, res) => {
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Express app running on port ${PORT}`));
+
+//  ---- Define a custom counter for button clicks  ---- 
+const buttonClickCounter = new client.Counter({
+  name: 'app_button_clicks_total',
+  help: 'Total number of times the primary button was clicked',
+  labelNames: ['button_id']
+});
+
+//  ---- Create an endpoint to receive the click event from the front-end  ---- 
+app.post('/api/track-click', (req, res) => {
+  const { id } = req.body;
+  buttonClickCounter.inc({ button_id: id || 'unknown' });
+  res.status(200).send('Click tracked');
+});
