@@ -257,7 +257,7 @@ In robotics and cloud-native systems, observability is used to detect **Hardware
 
 ## **About the Author**
 
-**Emmanuel Naweji** is a **Cloud/DevOps/SRE Architect** and a **Ph.D. Candidate** specializing in **AI/ML/Robotics and Cloud Native Systems**. He focuses on bridging the gap between advanced AI research and high-availability cloud infrastructure to build autonomous, self-healing systems.
+**Emmanuel Naweji** is a **Senior Cloud & Site Reliability Engineer** and a **Ph.D. Candidate** at National University, specializing in **AI/ML/Robotics and Cloud Native Systems**. He focuses on bridging the gap between advanced AI research and high-availability cloud infrastructure to build autonomous, self-healing systems.
 
 * **Website**: [emmanuelnaweji.com](https://www.emmanuelnaweji.com/)
 * **LinkedIn**: [linkedin.com/in/ready2assist](https://www.linkedin.com/in/ready2assist/)
